@@ -1,0 +1,2 @@
+# Projekti perdor vetem bibliotekat standarde te Python-it.
+# Nuk ka varësi të jashtme për t'u instaluar.

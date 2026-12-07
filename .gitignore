@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+results/*.json
+results/**/*.json
+!results/my_submission.json
